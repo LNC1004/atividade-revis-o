@@ -1,0 +1,33 @@
+body {
+    background-color: whitesmoke;
+}
+
+h1 {
+    color: chocolate;
+    font-family: Libertinus Sans;
+    text-align: center;
+}
+
+h2 {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+
+h3 {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+
+h4 {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+}
+
+img {
+    display: flex;
+  justify-content: center;     
+
+}
